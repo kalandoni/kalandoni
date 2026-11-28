@@ -47,7 +47,12 @@
     </style>
   </head>
   <body class="landing">
-    <form action="#" method="post">
+    <form
+      onsubmit="
+        window.location.href = 'index.html';
+        return false;
+      "
+    >
       <h2 class="title">
         Welcome to Dungeons and Dragons <br />Character Creator!
       </h2>

@@ -108,3 +108,28 @@ function myFunction7() {
   let d100 = Math.floor(Math.random() * 100) + 1;
   document.getElementById("heading7").innerHTML = d100;
 }
+
+function myFunction8() {
+  document.getElementById("heading1").innerHTML = "d4";
+  document.getElementById("heading2").innerHTML = "d6";
+  document.getElementById("heading3").innerHTML = "d8";
+  document.getElementById("heading4").innerHTML = "d10";
+  document.getElementById("heading5").innerHTML = "d12";
+  document.getElementById("heading6").innerHTML = "d20";
+  document.getElementById("heading7").innerHTML = "d100";
+  document.getElementById("heading8").innerHTML = "Reset";
+}
+
+//const myHeaders = new Headers();
+//myHeaders.append("Accept", "application/json");
+
+//const requestOptions = {
+//  method: "GET",
+//  headers: myHeaders,
+//  redirect: "follow",
+//};
+
+//fetch("https://www.dnd5eapi.co/api/2014/classes/:index", requestOptions)
+//  .then((response) => response.text())
+//  .then((result) => console.log(result))
+//  .catch((error) => console.error(error));

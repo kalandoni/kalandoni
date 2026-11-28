@@ -32,20 +32,26 @@
     </style>
   </head>
   <body class="fill-in">
-    <form action="#" method="post">
+    <form action="/Project/Main/landing.html" method="post">
       <label for="fullname">Full Name:</label>
-      <input type="text" id="name" name="name" required />
+      <input type="text" id="name" name="name" />
       <br />
       <label for="email">Email:</label>
-      <input type="email" id="email" name="email" required />
+      <input type="email" id="email" name="email" />
       <br />
       <label for="username">Username:</label>
-      <input type="text" id="username" name="username" required />
+      <input type="text" id="username" name="username" />
       <br />
       <label for="password">Password:</label>
-      <input type="password" id="password" name="password" required />
+      <input type="password" id="password" name="password" />
       <br />
-      <button type="submit">Sign Up</button>
+      <button type="submit" formaction="/Project/Main/landing.html">
+        Sign Up
+      </button>
+      <p>
+        Already have an account?
+        <a href="landing.html">Sign In</a>
+      </p>
     </form>
   </body>
 </html>

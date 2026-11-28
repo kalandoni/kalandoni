@@ -9,13 +9,13 @@ html {
 
 header {
   background-color: #000000ac;
-  width: 100%;
+  width: auto;
   height: 100%;
   margin: 0;
   color: white;
   font-family: "Times New Roman", Times, serif;
   text-align: center;
-  padding: 0;
+  padding: 20px;
   border-radius: 50px;
 }
 
@@ -32,7 +32,8 @@ header {
 #quick-guide {
   font-size: 30px;
   margin: 0px;
-  padding: 20px;
+  padding-top: 10px;
+  padding-bottom: 30px;
   text-align: center;
 }
 
@@ -41,7 +42,99 @@ header {
   text-decoration: underline;
   margin: 100px;
   font-size: 25px;
+  text-align: center;
 }
+
+/* Dice */
+
+#dice {
+  width: auto;
+  height: 300px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  background-image: url("purple.avif");
+  border: 20px solid #000000;
+  border-radius: 10px;
+  margin: 20px;
+  padding: 0px;
+}
+
+#heading8 {
+  background-color: #030303a2;
+  font-size: 35px;
+  text-align: center;
+  border-radius: 10px;
+  margin: 5px;
+  padding: 10px;
+  width: auto;
+}
+
+#reset {
+  border: none;
+  background: none;
+  padding: 10px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#dice-section {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 250px;
+}
+
+#dice-btn {
+  color: rgb(0, 0, 0);
+  font-family: "Times New Roman", Times, serif;
+  font-size: 80px;
+  margin: 5px;
+  padding: 0;
+  border: 3px solid #010101;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#new-dice-btn {
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+}
+
+img {
+  transition: transform 0.1s;
+}
+
+img:active {
+  transform: rotate(360deg);
+  transition: transform 0.1s;
+}
+
+h3 {
+  font-size: 55px;
+  text-align: center;
+  color: #ffffff;
+  background-color: #000000ac;
+  border-radius: 100px;
+  margin: 5px;
+  padding: 5px;
+  width: auto;
+}
+
+/* Race Class Background */
 
 #layout {
   display: flex;
@@ -81,15 +174,19 @@ header {
   font-size: 30px;
 }
 
+li {
+  font-size: 40px;
+  margin: 5px 0;
+}
+
 /* Character Sheet Layout */
 
 .box4 {
-  background-color: #fff7d5ec;
+  background-color: #fff7d5;
   border-radius: 20px;
-  min-width: 50%;
-  min-height: 50%;
+  width: auto;
   border: 5px solid #000000;
-  margin: 5px;
+  margin-top: px;
   padding: 15px;
   font-size: 45px;
   text-align: center;
@@ -99,7 +196,7 @@ header {
   display: flex;
   flex-direction: column;
   align-items: center;
-  background-color: #ffee00;
+  background-color: #ffd102;
   border: 2px solid #000000;
   border-radius: 20px;
   width: 35%;
@@ -170,8 +267,8 @@ select {
 
 #random-character-stats {
   border: 2px solid #000000;
-  background: #c801ffb4;
-  padding: 0px;
+  background: #5d007768;
+  padding: 2px;
   margin: 0px;
   font-size: 20px;
   cursor: pointer;
@@ -204,41 +301,6 @@ input[type="text"] {
   margin-bottom: 0px;
   width: 10%;
   height: 30px;
-}
-
-#dice {
-  background-color: #00000090;
-  width: 100%;
-  height: 100%;
-}
-
-#dice-section {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  margin-top: 40px;
-}
-
-#dice-btn {
-  color: rgb(0, 0, 0);
-  font-family: "Times New Roman", Times, serif;
-  font-size: 80px;
-  margin: 5px;
-  padding: 5px;
-  border: 3px solid #010101;
-  border-radius: 5px;
-  cursor: pointer;
-}
-
-h3 {
-  font-size: 55px;
-  text-align: center;
-  color: #ffffff;
-  background-color: #000000;
-  border-radius: 100px;
-  margin: 20px;
 }
 
 footer {
